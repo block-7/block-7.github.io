@@ -1,0 +1,138 @@
+# Site settings for the Chirpy theme
+# Docs: https://github.com/cotes2020/jekyll-theme-chirpy
+
+theme: jekyll-theme-chirpy
+
+lang: en
+timezone: UTC
+
+title: Block7
+tagline: DFIR writeups, investigations & notes
+description: >-
+  Digital forensics and incident response writeups: memory, disk, network
+  and log analysis, CTF challenges, and threat hunting notes.
+
+url: "https://block-7.github.io"
+baseurl: ""
+
+github:
+  username: block-7
+
+twitter:
+  username:
+
+social:
+  name: Block7
+  email:
+  links:
+    - https://github.com/block-7
+
+webmaster_verifications:
+  google:
+  bing:
+
+analytics:
+  google:
+    id:
+  goatcounter:
+    id:
+
+pageviews:
+  provider:
+
+# light | dark | (empty = follow system)
+theme_mode:
+
+cdn:
+
+# Put an image at assets/img/avatar.png and set: avatar: /assets/img/avatar.png
+avatar:
+
+social_preview_image:
+
+toc: true
+
+comments:
+  # giscus | disqus | utterances (empty = off)
+  provider:
+
+assets:
+  self_host:
+    enabled:
+    env:
+
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+    deny_paths:
+
+paginate: 10
+
+kramdown:
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: true
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - "*.config.js"
+  - "package*.json"
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/

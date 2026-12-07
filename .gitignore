@@ -1,0 +1,24 @@
+# Bundler cache
+.bundle
+vendor
+Gemfile.lock
+
+# Jekyll cache
+.jekyll-cache
+.sass-cache
+_site
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Never commit evidence files
+*.raw
+*.mem
+*.vmem
+*.E01
+*.dd
+*.pcap
+*.pcapng
